@@ -1,16 +1,38 @@
-## Hi there 👋
+### Hi, I'm 刘宸睿 (Chenrui Liu) 👋
 
-<!--
-**lcr041129/lcr041129** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**金融工程（本科 @ 厦门大学，2027）→ MSc Quantitative Finance @ NUS（2027 入学）**
 
-Here are some ideas to get you started:
+> A 股因子研究 · 量化回测 · Python / DuckDB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📌 主要项目
+
+**[A 股特质波动率因子：从数据体检到可交易回测](https://github.com/lcr041129/open_quant)**
+
+在一个开源量化框架的基础上，**重写了因子评估与回测层**，跑通「数据体检 → 因子检验 → 可交易回测」的完整链路。
+
+| 指标 | 结果 |
+|---|---|
+| 样本 | A 股 2016–2026，452,672 个股票-月（DuckDB, 1.4 GB） |
+| 月度 Rank IC | **0.0989（t = 7.76）** |
+| 是不是市值/彩票偏好影子 | **不是**：MAX 正交化后仍保留 **54.1%** 预测力 |
+| 多空（面板） | 毛 18.45% / 年 → 扣 30bps 净 15.77% / 年 |
+| **可交易回测（250 万）** | **年化 6.70%、夏普 0.37、超额 +1.44%** |
+| 策略容量 | 250→1000 万：6.70% → 8.39% |
+
+- 自己写了**事件驱动回测引擎**：整手、涨跌停/停牌、佣金（最低 5 元/笔）、印花税（分段）、价差、除权除息、逐日净值
+- 完整报告：[docs/FACTOR_REPORT.md](https://github.com/lcr041129/open_quant/blob/research/spec-vol/docs/FACTOR_REPORT.md)
+- 一句话结论：**因子有效但超额很薄——成本 1.66%/年是第一杀手（其中 54% 是最低 5 元佣金）**
+
+---
+
+### 🛠 其他
+
+- 【论文】A 股中小企业信用风险预警（999 家 × 8 季度 × 51 变量；AUC 0.9427）
+- 【实习】中粮祈德丰 场外衍生品（2026.10–至今）· 国盛证券 宏观研究（2026.05–09）
+
+### 🔗 联系
+
+- 邮箱：【17866666178@163.com】
+- LinkedIn：【https://www.linkedin.com/in/%E5%AE%B8%E7%9D%BF-%E5%88%98-092045447】
