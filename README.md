@@ -1,11 +1,11 @@
 # 刘宸睿 | Chenrui Liu
 
-厦门大学金融工程本科在读，预计 2027 年毕业。已获新加坡国立大学理学院量化金融硕士（MSc in Quantitative Finance）录取，预计 2027 年 8 月入学。
+厦门大学金融工程2023级本科生，新加坡国立大学理学院量化金融硕士（MSc in Quantitative Finance），2027 年 8 月入学。
 
 目前在北京，正在寻找量化研究方向的实习机会，主要关注商品期货与 CTA 策略、衍生品定价及多因子投资。
 
 - **Research Interests** · Systematic Trading, Commodity Futures, Derivatives Pricing
-- **Technical Skills** · Python, SQL, MATLAB, Pandas, NumPy, DuckDB, Git
+- **Technical Skills** · Python, SQL, Pandas, NumPy, DuckDB, Git
 
 ## 实习经历
 
