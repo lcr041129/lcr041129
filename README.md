@@ -19,21 +19,18 @@
 
 ## 量化研究
 
-### [A 股特质波动率因子研究与股指期货对冲](https://github.com/lcr041129/open_quant)
+### A 股低特质波动率选股与股指期货对冲
 
-`Python` `DuckDB` `Factor Investing` `Event-driven Backtesting`
+基于开源量化框架开展 A 股截面因子研究，扩展因子评价、
+事件驱动回测及股指期货对冲模块。
 
-基于 [ShenzhenLime/open_quant](https://github.com/ShenzhenLime/open_quant) 开源框架，扩展因子评估与回测模块，研究 A 股低特质波动率异象（IVOL）在实际交易约束下的表现。
-
-- **因子构建与检验**：基于滚动四因子回归估计特质波动率，进行市值中性化、分组检验及 MAX 因子正交化分析。
-- **事件驱动回测**：引入整手交易、涨跌停、停牌、交易费用及持仓缓冲机制，分析资金规模与交易摩擦对组合表现的影响。
-- **股指期货对冲**：基于中证 500 股指期货（IC）的历史合约数据，研究期现基差、合约换月及滚动 β 对冲效果。
-
-2016–2026 年的历史样本中，市值中性化后的月均 Rank IC 约为 0.099。考虑交易约束后，250 万元模拟账户相对全市场等权基准的年化收益差为 1.44 个百分点，月度回归 Alpha 的 t 值为 1.42。
-
-研究结果表明，截面选股能力与账户层面的超额收益之间仍存在明显差距。
-
-[研究报告](https://github.com/lcr041129/open_quant/blob/research/spec-vol/docs/FACTOR_REPORT.md) · [回测引擎](https://github.com/lcr041129/open_quant/blob/research/spec-vol/research/backtest/engine.py) · [股指期货对冲](https://github.com/lcr041129/open_quant/tree/research/spec-vol/research/hedge) · [单元测试](https://github.com/lcr041129/open_quant/tree/research/spec-vol/tests)
+- 在 447,657 个股票月样本上检验低特质波动率因子，
+  市值中性化后月均 Rank IC 为 0.0983（t = 7.66）。
+- 实现考虑整手、涨跌停、停牌、最低佣金及印花税的
+  股票账户模拟，并检验交易时点与资金规模敏感性。
+- 使用中证 500 股指期货进行滚动 β 对冲，
+  共同样本年化波动率由 20.63% 降至 13.00%，
+  进一步分析极端行情下的对冲损失与期现收益差异。
 
 ## 学术研究
 
